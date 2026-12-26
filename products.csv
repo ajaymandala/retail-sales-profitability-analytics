@@ -1,0 +1,13 @@
+product_id,category,product,unit_price,unit_cost
+1,Technology,Wireless Mouse,850,440
+2,Technology,Keyboard,1650,920
+3,Technology,Headphones,2400,1360
+4,Technology,USB Hub,1200,680
+5,Furniture,Desk Chair,5500,4200
+6,Furniture,Study Desk,7200,5600
+7,Furniture,Bookshelf,4800,3650
+8,Furniture,Storage Cabinet,6200,4870
+9,Office Supplies,Notebook Pack,300,135
+10,Office Supplies,Pens Set,220,90
+11,Office Supplies,Desk Organizer,600,290
+12,Office Supplies,Printer Paper,450,240

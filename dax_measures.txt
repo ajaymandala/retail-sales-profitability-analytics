@@ -1,0 +1,21 @@
+Revenue = SUM ( Sales[Net Sales] )
+
+Gross Profit = SUM ( Sales[Profit] )
+
+COGS Total = SUM ( Sales[COGS] )
+
+Profit Margin = DIVIDE ( [Gross Profit], [Revenue] )
+
+Orders = DISTINCTCOUNT ( Sales[Order ID] )
+
+Units Sold = SUM ( Sales[Quantity] )
+
+Average Order Value = DIVIDE ( [Revenue], [Orders] )
+
+Discount Amount = SUM ( Sales[Gross Sales] ) - [Revenue]
+
+Loss Lines = CALCULATE ( COUNTROWS ( Sales ), Sales[Profit] < 0 )
+
+Revenue Previous Year = CALCULATE ( [Revenue], SAMEPERIODLASTYEAR ( 'Calendar'[Date] ) )
+
+Revenue YoY = IF ( HASONEVALUE ( 'Calendar'[Year] ), DIVIDE ( [Revenue] - [Revenue Previous Year], [Revenue Previous Year] ) )
